@@ -1,7 +1,25 @@
-Official project facts (the source of truth for resolving the conflict)
+# Schedule: Student Helpdesk Ticket Process
 
-Deadline / key date : 21 December 2026
-Venue               : IT Conference Room
-Approved budget     : PKR 310,000
+Process go-live is set below.
 
-Rule: when two versions disagree on a fact, the official facts win. When two versions each add a different valid row, keep both rows.
+<<<<<<< main
+Process go-live: 21 December 2026
+=======
+Process go-live: 30 December 2026
+>>>>>>> add-schedule
+
+Venue: IT Conference Room
+
+## Tasks
+
+| Task | Owner | Due |
+|---|---|---|
+| Executive summary | Bilal | 27 Nov |
+<<<<<<< main
+| Ticket categories | Imran | 01 Dec |
+=======
+| Reply templates | Laiba | 05 Dec |
+>>>>>>> add-schedule
+
+_End of file._
+
