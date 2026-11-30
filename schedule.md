@@ -4,6 +4,8 @@ Process go-live: 21 December 2026
 
 Venue: IT Conference Room
 
+Approved budget: PKR 310,000
+
 ## Tasks
 
 | Task | Owner | Due |
